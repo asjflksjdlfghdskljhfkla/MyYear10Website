@@ -72,13 +72,20 @@ img {
 
 
 /* Styling for a footer section to take a bit of spcae at the bottom of the page */
-.footer{
+.footera{
     background-color: rgb(71, 71, 71);
     color: white;
     text-align: right;
+    padding: 3em 3em;
+}
+.footerb{
+    background-color: rgb(71, 71, 71);
+    color: white;
+    text-align: left;
     padding: 3em 3em;
 }
 
 a{
     image-rendering: pixelated;
 }
+
