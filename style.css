@@ -8,7 +8,14 @@ html {
     font-family: Arial, sans-serif;
     box-sizing: border-box;
 }
-
+@font-face{
+    font-family: phyrexian;
+    src: url(fonts/mtg-phyrexian.otf);
+}
+@font-face {
+    font-family: brush;
+    src: url(fonts/CaveatBrush-Regular.ttf);
+}
 /* reset for images to ensure they ar 100% of the parent container width */
 img {
     width: 100%;
@@ -23,7 +30,7 @@ img {
     display: flex;
     justify-content: center;
     align-items: center;
-    color: white;
+    color: rgb(255, 0, 53);
     text-align: center;
     position: relative;
 }
@@ -36,10 +43,13 @@ img {
 
 /* nice big font on a banner style background */
 .topic-title{
-    color: white;
+    font-family: "brush";
+    color: rgb(255, 0, 53);
     font-size: 2em;
     padding: 0.1em 3em;
-    background-color: rgb(71, 71, 71);
+    background-color: rgb(14, 19, 31);
+    letter-spacing: 0.1em ;
+    
 }
 
 /* Three column grid with a nice big gap */
@@ -55,8 +65,9 @@ img {
 
 /* Styling for the individual topic cards rounded edges background color and a drop shadow */
 .topic-card{
-    background-color: rgb(71, 71, 71);
-    color: white;
+     font-family: "brush";
+    background-color: rgb(56, 64, 95);
+    color: rgb(255, 0, 53);
     padding: 1em;
     border-radius: 0.5em;
     box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.2);
@@ -73,14 +84,16 @@ img {
 
 /* Styling for a footer section to take a bit of spcae at the bottom of the page */
 .footera{
-    background-color: rgb(71, 71, 71);
-    color: white;
+    font-family: "brush";
+    background-color: rgb(139, 147, 156);
+    color: rgb(255, 0, 53);
     text-align: right;
     padding: 3em 3em;
 }
 .footerb{
-    background-color: rgb(71, 71, 71);
-    color: white;
+     font-family: "phyrexian";
+    background-color: rgb(139, 147, 156);
+    color: rgb(255, 0, 53);
     text-align: left;
     padding: 3em 3em;
 }
