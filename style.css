@@ -46,7 +46,7 @@ img {
     font-family: "brush";
     color: rgb(255, 0, 53);
     font-size: 2em;
-    padding: 0.1em 3em;
+    padding: 0.01em 3em;
     background-color: rgb(14, 19, 31);
     letter-spacing: 0.1em ;
     
@@ -63,8 +63,28 @@ img {
     margin: 3em auto;
 }
 
+/* one column */
+.onebox{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6em;
+    /* bring the whole section in off the sides of the page */
+    width: 70%;
+    /* top margin of 3em and center right/left */
+    margin: 3em auto;
+}
+
+
 /* Styling for the individual topic cards rounded edges background color and a drop shadow */
 .topic-card{
+     font-family: "brush";
+    background-color: rgb(56, 64, 95);
+    color: rgb(255, 0, 53);
+    padding: 1em;
+    border-radius: 0.5em;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.2);
+}
+.topic-cardb{
      font-family: "brush";
     background-color: rgb(56, 64, 95);
     color: rgb(255, 0, 53);
